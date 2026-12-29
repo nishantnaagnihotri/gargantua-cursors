@@ -6,6 +6,25 @@ An animated Linux cursor theme built around a miniature black hole. Light flows 
 
 The native Xcursor theme contains **36 animated roles**, 104 compatibility aliases and six sizes (24, 32, 40, 48, 64 and 96 px). The optional Cinnamon extension adds desktop lensing, orbiting particles and stationary click ripples. The theme works independently.
 
+## Prebuilt downloads
+
+Download the theme from [GitHub Releases](https://github.com/nishantnaagnihotri/gargantua-cursors/releases/latest). The Cinnamon extension is optional. From your download folder, set the version to match your files.
+
+```bash
+version=v1.0.0
+mkdir -p ~/.icons
+tar -xzkf "Gargantua-Gravity-$version.tar.gz" -C ~/.icons
+```
+
+For Cinnamon 6.4 on X11, you can also install the companion extension.
+
+```bash
+mkdir -p ~/.local/share/cinnamon/extensions
+tar -xzkf "Gargantua-Cinnamon-$version.tar.gz" -C ~/.local/share/cinnamon/extensions
+```
+
+Move any previous installation aside before extracting. Select **Gargantua-Gravity** in your cursor settings and follow [Optional Cinnamon effects](#optional-cinnamon-effects) if applicable. To verify both downloads, place both archives and the matching SHA256SUMS file together and run `sha256sum -c SHA256SUMS`.
+
 ## Build and install
 
 On Linux Mint, install the build tools and clone the repository.
@@ -57,6 +76,12 @@ make preview
 ```
 
 Tests decode every cursor size with libXcursor, check hotspots and fixed precision silhouettes, simulate Cinnamon interactions, and exercise installation in temporary home directories. The simulations do not test a live compositor. Preview images are generated from the compiled theme.
+
+## Release process
+
+Pull requests, pushes to main and manual workflow runs build and test the project and save snapshot packages for 14 days. To reproduce the packaging step locally, run `make test` followed by `bash scripts/package.sh`. Find the results under `build/packages/snapshot/`.
+
+Pushing a new stable tag matching `vMAJOR.MINOR.PATCH` to the upstream repository publishes both tested archives and SHA256SUMS. Manual runs do not publish releases.
 
 ## Uninstall
 
