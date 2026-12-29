@@ -1,0 +1,86 @@
+{
+  "lens": {
+    "type": "header",
+    "description": "Live lens \u2022 Super+Shift+G to toggle"
+  },
+  "radius": {
+    "type": "spinbutton",
+    "default": 72,
+    "min": 36,
+    "max": 160,
+    "step": 4,
+    "units": "px",
+    "description": "Lens radius"
+  },
+  "strength": {
+    "type": "spinbutton",
+    "default": 28,
+    "min": 0,
+    "max": 65,
+    "step": 1,
+    "units": "%",
+    "description": "Light bending"
+  },
+  "motion": {
+    "type": "switch",
+    "default": true,
+    "description": "Respond to pointer speed"
+  },
+  "fullscreen": {
+    "type": "switch",
+    "default": true,
+    "description": "Pause in fullscreen applications"
+  },
+  "quiet": {
+    "type": "switch",
+    "default": true,
+    "description": "Only show effects on black hole cursors"
+  },
+  "eco": {
+    "type": "switch",
+    "default": false,
+    "description": "Limit updates to 20 per second"
+  },
+  "details": {
+    "type": "header",
+    "description": "Orbit and light"
+  },
+  "stars": {
+    "type": "spinbutton",
+    "default": 7,
+    "min": 0,
+    "max": 12,
+    "step": 1,
+    "units": "",
+    "description": "Orbiting particles"
+  },
+  "speed": {
+    "type": "spinbutton",
+    "default": 100,
+    "min": 20,
+    "max": 200,
+    "step": 10,
+    "units": "%",
+    "description": "Orbit speed"
+  },
+  "tint": {
+    "type": "combobox",
+    "default": "amber",
+    "options": {
+      "Amber": "amber",
+      "Violet": "violet",
+      "Ice": "ice"
+    },
+    "description": "Glow colour"
+  },
+  "ring": {
+    "type": "switch",
+    "default": true,
+    "description": "Show a thin ring around the lens core"
+  },
+  "pulse": {
+    "type": "switch",
+    "default": true,
+    "description": "Click ripples \u2022 gold left, cyan middle, purple right"
+  }
+}

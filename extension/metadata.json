@@ -1,0 +1,9 @@
+{
+  "uuid": "gargantua-gravity@ni2",
+  "name": "Gargantua Gravity",
+  "description": "Orbit lens with stationary click feedback. Super+Shift+G toggles effects.",
+  "version": 1,
+  "cinnamon-version": [
+    "6.4"
+  ]
+}
